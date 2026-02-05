@@ -25,3 +25,4 @@ __pycache__/
 # IDEs (Opcional, pero recomendado)
 .vscode/
 .idea/
+docs/*.csv

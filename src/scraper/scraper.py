@@ -25,7 +25,6 @@ with sync_playwright() as p:
         modal_menu.wait_for( state= 'attached', timeout=10000 )
 
         # Download process
-
         with page.expect_download() as download_info:
             button_modal_export = page.locator('[data-testid="export-download-button"]')
             button_modal_export.wait_for(state='visible', timeout=2000)
